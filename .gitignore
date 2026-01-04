@@ -1,0 +1,6 @@
+vendor/
+.env
+config.ini
+*.zip
+*.log
+cron/worker.lock
